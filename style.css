@@ -178,6 +178,36 @@ body {
   line-height: 1.2;
 }
 
+/* Discord button (under the logo) */
+.discord-btn {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 8px 14px;
+  background: #5865F2;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(88, 101, 242, 0.5);
+  transition: background 0.2s, box-shadow 0.2s, transform 0.2s;
+}
+
+.discord-btn:hover,
+.discord-btn:focus-visible {
+  background: #4752C4;
+  box-shadow: 0 0 16px rgba(88, 101, 242, 0.8);
+  transform: translateY(-1px);
+}
+
+.discord-btn img {
+  width: 20px;
+  height: 20px;
+}
+
 /* Hero Section */
 .hero {
   padding: 40px 16px;
