@@ -24,7 +24,7 @@
 
 <main class="project-page">
   <h1>Privacy Policy for X1 BOX</h1>
-  <p class="subtitle">Last updated: February 14, 2026</p>
+  <p class="subtitle">Last updated: October 26, 2026</p>
 
   <div class="description">
     <h2>Introduction</h2>
@@ -44,7 +44,7 @@
     <ul>
       <li>Emulator settings and controller mappings</li>
       <li>Game library metadata and local artwork cache</li>
-      <li>Save data and app-generated files</li>
+      <li>Save data, save states and app-generated files</li>
       <li>Folders/files you explicitly select through Android file picker flows</li>
       <li>User-provided Xbox system files (for emulator setup)</li>
     </ul>
@@ -53,8 +53,25 @@
     <p>X1 BOX uses Android storage/file picker mechanisms so you can choose your own folders and files. Access is limited to files and folders you explicitly select.</p>
 
     <h2>Network Use and Third-Party Services</h2>
-    <h3>Optional Box Art Lookup</h3>
-    <p>If you enable box-art lookup, the app may send standard network requests to retrieve artwork for your game library. Those third-party servers may receive technical request data (such as IP address and user agent) required to serve content.</p>
+    <h3>Box Art</h3>
+    <p>The game library downloads cover images for your games from a public GitHub repository, using the game's title. GitHub receives the technical request data needed to serve the images, such as your IP address and user agent.</p>
+
+    <p>The multiplayer and online features below are off until you turn them on in Settings.</p>
+
+    <h3>System Link (Local Network Multiplayer)</h3>
+    <p>When you turn on System Link, the app exchanges the emulated console's game network traffic with other devices on your local network. This includes the emulated console's network (MAC) address, which you can randomize in Settings. To help you find other players, the app may broadcast discovery messages on your local network. This traffic goes directly between devices and is not sent to us.</p>
+
+    <h3>XLink Kai</h3>
+    <p>When you choose XLink Kai mode, the app sends the emulated console's System Link traffic to the computer you enter in Settings, which runs the XLink Kai Engine. XLink Kai then relays it over the internet to other players. XLink Kai is a third-party service run by Team XLink, and its own privacy policy applies.</p>
+
+    <h3>Insignia (Online Play)</h3>
+    <p>When you enable online networking, the emulated console can connect to the internet. With Insignia, a third-party replacement for the original Xbox Live service:</p>
+    <ul>
+      <li>The app downloads Insignia's public server address list from insignia.live.</li>
+      <li>The emulated console and your games connect to Insignia's servers and to other players, the same way an original Xbox does. This can include your gamertag and the emulated console's identity, such as its serial number, online key and network address.</li>
+      <li>Your Insignia account is created and managed with Insignia, not with us. Insignia's own privacy policy applies to that data.</li>
+    </ul>
+    <p>Games may also connect to other online services they support while online networking is on.</p>
 
     <h3>External Links</h3>
     <p>The Service may include links to third-party websites (for example upstream project pages). We are not responsible for the privacy practices of those external sites.</p>
