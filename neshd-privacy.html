@@ -25,16 +25,16 @@
 
 <main class="project-page">
   <h1>Privacy Policy for NES HD</h1>
-  <p class="subtitle">Last updated: July 16, 2026</p>
+  <p class="subtitle">Last updated: October 27, 2026</p>
 
   <div class="description">
     <h2>Introduction</h2>
     <p>NES HD ("we," "our," or "us") is an Android application for NES and Famicom emulation powered by the Mesen emulation core (the "Service"). This Privacy Policy explains what information the Service accesses, stores, and shares.</p>
 
     <h2>Information We Do Not Collect</h2>
-    <p>NES HD is designed to run locally on your device. We do not operate an account or analytics service, and we do not intentionally collect:</p>
+    <p>NES HD is designed to run locally on your device. We do not operate our own account, server, or analytics service, and we do not collect:</p>
     <ul>
-      <li>Names, email addresses, or other personal identification information</li>
+      <li>Names, email addresses, or other personal identification information (other than the RetroAchievements sign-in described below, which goes directly to RetroAchievements)</li>
       <li>Contact lists or precise location data</li>
       <li>Advertising identifiers</li>
       <li>Usage analytics, telemetry, or device identifiers for profiling</li>
@@ -50,6 +50,7 @@
       <li>An FDS BIOS file you explicitly select</li>
       <li>Save states, preview images, battery-backed saves, and per-game cheat selections</li>
       <li>High-resolution texture packs and downloaded cover art</li>
+      <li>If you sign in to RetroAchievements: your RetroAchievements username and the login token it issues (your password is never stored), your achievement preferences, and cached achievement badge images</li>
     </ul>
 
     <h2>Permissions and File Access</h2>
@@ -57,10 +58,20 @@
 
     <h2>Network Use and Third-Party Services</h2>
     <p>Core emulation works locally. NES HD may use internet access to download game cover artwork from repositories hosted on GitHub when your library is displayed. The requested artwork path can identify a game title or region. GitHub may also receive standard connection information such as your IP address and user agent. Review <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub's Privacy Statement</a> for details.</p>
-    <p>The app does not send ROM files, BIOS files, save data, cheat selections, or emulator state to the cover-art service.</p>
+    <p>When you choose <strong>Download HD Pack</strong>, NES HD downloads a pack catalog and the selected texture pack from GitHub. GitHub receives standard connection information and can see which pack was requested.</p>
+    <p>The app does not send ROM files, BIOS files, save data, cheat selections, or emulator state to the cover-art or HD pack services.</p>
+
+    <h2>RetroAchievements (Optional)</h2>
+    <p>RetroAchievements support is off until you sign in. When you sign in, your username and password are sent directly to <a href="https://retroachievements.org" target="_blank" rel="noopener noreferrer">RetroAchievements.org</a>, which returns a login token that NES HD stores on your device in place of your password. While you are signed in and achievements are enabled, NES HD sends RetroAchievements:</p>
+    <ul>
+      <li>Your username and login token</li>
+      <li>A hash (fingerprint) calculated from the game you start, used to identify the game. The game file itself is never uploaded.</li>
+      <li>Achievements you unlock and periodic status updates about the game you are playing</li>
+    </ul>
+    <p>NES HD also downloads achievement lists and badge images from RetroAchievements. This information is handled by RetroAchievements under its own terms and privacy policy, and your activity may be visible on your RetroAchievements profile. You can turn achievements off or sign out at any time in Settings; signing out removes the stored token from the app.</p>
 
     <h2>Data Sharing and Sale</h2>
-    <p>We do not sell or share your personal data. NES HD does not operate a remote account or cloud-save backend. Standard network information is processed by GitHub only when it serves optional cover-art files, as described above.</p>
+    <p>We do not sell your personal data, and we do not receive it. NES HD does not operate a remote account or cloud-save backend. Information is sent to third parties only as described above: standard network information to GitHub when it serves cover art or HD packs, and your account and gameplay information to RetroAchievements if you choose to sign in.</p>
 
     <h2>Data Retention and Deletion</h2>
     <p>App data and cached artwork are stored locally on your device. You can remove them by clearing NES HD's storage or uninstalling the app through Android system settings. Files you placed outside the app's private storage may need to be deleted separately using your device's file manager.</p>
