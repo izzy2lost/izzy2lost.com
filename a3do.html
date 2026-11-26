@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>a3DO · izzy2lost</title>
+<meta name="description" content="a3DO is a 3DO Interactive Multiplayer emulator for Android phones, tablets, handhelds and Google TV, with a built-in open-source BIOS, box-art library and RetroAchievements. Testers needed.">
+<link rel="icon" type="image/svg+xml" href="assets/a3do.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="crt-off">
+<canvas id="starfield"></canvas>
+
+<div class="crt-toggle">
+  <label>
+    <input type="checkbox" id="crtSwitch">
+    <span></span>
+    <span>CRT Mode</span>
+  </label>
+</div>
+
+<header class="navbar">
+  <a href="index.html" class="back">&#10094; Back</a>
+  <a href="https://discord.gg/YY6Fjc2Ebd" target="_blank" rel="noopener noreferrer" class="discord-btn">
+    <img src="assets/discord.svg" alt="" width="20" height="20">
+    <span>Join the Discord</span>
+  </a>
+</header>
+
+<main class="project-page">
+  <img src="assets/a3do.svg" class="project-icon-large" alt="a3DO icon">
+  <h1>a3DO</h1>
+  <p class="subtitle">3DO Interactive Multiplayer emulator for Android and Google TV</p>
+  <div class="coming-soon">Testers needed</div>
+  <p class="testers-needed">Want to help test a3DO on your phone, handheld or TV?</p>
+
+  <div class="project-links">
+    <a href="mailto:izzynochill@gmail.com?subject=a3DO%20Testing" class="email-cta">
+      <img src="assets/Gmail_icon_(2020).svg" class="gmail-icon" alt="">
+      <span>Email to become a tester</span>
+    </a>
+  </div>
+
+  <div class="description">
+    <p>a3DO is a new emulator for the 3DO Interactive Multiplayer, written from the ground up in modern C++ for phones, tablets, gaming handhelds and Android TV. Point it at a folder of disc images to build a library with box art, then play with a gamepad, the on-screen controls or a TV remote.</p>
+    <p><strong>No games or commercial BIOS files are included.</strong> Games start without a BIOS dump thanks to the built-in opera-boot BIOS; your own legally obtained 3DO BIOS is optional.</p>
+  </div>
+
+  <div class="features">
+    <h2>Key Features</h2>
+    <ul>
+      <li>Built-in open-source BIOS (opera-boot), with optional support for your own BIOS</li>
+      <li>ISO, BIN/CUE, IMG and CHD disc images</li>
+      <li>Multi-disc games with live disc swapping</li>
+      <li>Game library with A&ndash;Z filters, search and a box-art carousel, with a downloadable cover pack</li>
+      <li>Ten save state slots with pictures, and separate save memory for each game</li>
+      <li>RetroAchievements (casual mode)</li>
+      <li>Vulkan and OpenGL ES rendering, with custom Adreno/Turnip drivers on compatible 64-bit devices</li>
+      <li>4:3 and 16:9 display modes, optional bezels and CRT effects</li>
+      <li>50/60 Hz system modes and an optional CPU boost that keeps audio and video timing</li>
+      <li>Physical gamepads, configurable on-screen controls and TV remotes</li>
+      <li>Portrait and landscape layouts, and up to 120 Hz display presentation</li>
+    </ul>
+  </div>
+
+  <div class="features">
+    <h2>Device Requirements</h2>
+    <ul>
+      <li>Android 7.0 or newer (API 24+)</li>
+      <li>ARM device, 64-bit (arm64-v8a) or 32-bit (armeabi-v7a), including most Google TV and Android TV devices</li>
+      <li>Vulkan or OpenGL ES GPU</li>
+      <li>Your own legally obtained game images</li>
+      <li>Optional: your own 3DO BIOS dump</li>
+    </ul>
+  </div>
+
+  <div class="features">
+    <h2>Getting Started</h2>
+    <ol>
+      <li>Choose the folder holding your 3DO disc images. On a TV, use <em>Add games</em> to copy them in with a file manager.</li>
+      <li>Pick a game in the library to play it.</li>
+      <li>Open Settings to download box art, change the display mode, or sign in to RetroAchievements.</li>
+      <li>Press Start and Select together, or tap the menu button, for the in-game menu with save states and disc swapping.</li>
+    </ol>
+  </div>
+
+  <div class="features">
+    <h2>A Note on Compatibility</h2>
+    <p>a3DO is under active development. Commercial games including Road Rash, The Need for Speed, Alone in the Dark and Blade Force reach correctly rendered gameplay, and compatibility keeps growing. CD audio tracks are not played yet. The 3DO is a demanding machine to emulate, so lower-powered TV boxes may run some games below full speed.</p>
+  </div>
+
+  <div class="features">
+    <h2>License &amp; Credits</h2>
+    <p>a3DO is developed by izzy2lost. It is based on Retro-3DO by Crown Park Computing, and is distributed under the MIT License; the original code is Copyright &copy; 2026 Crown Park Computing. The built-in BIOS is opera-boot by trapexit, licensed under GPL-2.0. a3DO also uses SDL3, Dear ImGui, rcheevos (RetroAchievements), libchdr, AdrenoTools and the Roboto typeface, each under its own licence. Cover scans come from thecoverproject.net and arcadeartwork.org.</p>
+    <div class="project-links">
+      <a href="https://opensource.org/license/mit" target="_blank" rel="noopener noreferrer" class="btn btn-neon-pink">View License (MIT)</a>
+      <a href="https://github.com/izzy2lost/a3DO" target="_blank" rel="noopener noreferrer" class="btn btn-neon-pink">Source Code</a>
+      <a href="https://github.com/izzy2lost/a3DO-core" target="_blank" rel="noopener noreferrer" class="btn btn-neon-pink">Core Source</a>
+      <a href="https://github.com/trapexit/opera-boot" target="_blank" rel="noopener noreferrer" class="btn btn-neon-pink">opera-boot</a>
+      <a href="https://github.com/izzy2lost/a3DO-covers" target="_blank" rel="noopener noreferrer" class="btn btn-neon-pink">Cover Pack</a>
+      <a href="a3do-privacy.html" class="btn btn-neon-pink">Privacy Policy</a>
+    </div>
+  </div>
+
+  <footer class="project-footer">
+    <p>&copy; 2026 izzy2lost. Licensed under MIT.</p>
+    <p class="disclaimer">No games or commercial BIOS files are included. a3DO is not affiliated with or endorsed by The 3DO Company or any game publisher. 3DO is a trademark of its respective owner.</p>
+  </footer>
+</main>
+
+<script src="script.js"></script>
+<script src="starfield.js"></script>
+</body>
+</html>
